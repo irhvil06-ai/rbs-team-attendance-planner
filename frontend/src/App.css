@@ -1,0 +1,240 @@
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 224px minmax(0, 1fr);
+  background: #f4f6f8;
+}
+
+.sidebar {
+  padding: 28px 16px;
+  color: white;
+  background: #16324f;
+}
+
+.brand {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 34px;
+  border: 2px solid #88b8d8;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 6px;
+}
+
+.sidebar a {
+  color: #d7e5ef;
+  padding: 11px 12px;
+  border-radius: 7px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  color: white;
+  background: #24527a;
+}
+
+.main-content {
+  min-width: 0;
+  padding: 32px;
+}
+
+.page-header,
+.panel-heading,
+.employee-row,
+.employee-name {
+  display: flex;
+  align-items: center;
+}
+
+.page-header {
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.page-header h1,
+.panel h2 {
+  margin: 2px 0 0;
+  color: #172033;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #748090;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.date {
+  color: #657184;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.kpi-card,
+.panel {
+  border: 1px solid #e1e5ea;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 4px 16px rgba(31, 43, 61, 0.05);
+}
+
+.kpi-card {
+  display: grid;
+  gap: 5px;
+  padding: 18px;
+}
+
+.kpi-card span {
+  color: #748090;
+  font-size: 13px;
+}
+
+.kpi-card strong {
+  color: #172033;
+  font-size: 28px;
+}
+
+.kpi-card small {
+  color: #8993a2;
+}
+
+.panel {
+  padding: 22px;
+}
+
+.panel-heading {
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.panel-heading button {
+  border: 0;
+  border-radius: 7px;
+  padding: 9px 13px;
+  color: white;
+  background: #316f9d;
+  cursor: pointer;
+}
+
+.employee-table {
+  display: grid;
+  gap: 8px;
+}
+
+.employee-row {
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px;
+  border: 1px solid #edf0f3;
+  border-radius: 8px;
+}
+
+.employee-name {
+  gap: 11px;
+  min-width: 0;
+}
+
+.employee-name div {
+  display: grid;
+  color: #172033;
+}
+
+.employee-name small {
+  color: #7d8797;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: #316f9d;
+  font-weight: 700;
+}
+
+.status {
+  padding: 5px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  white-space: nowrap;
+  background: #edf1f5;
+  color: #596579;
+}
+
+.status-available {
+  background: #e7f6ef;
+  color: #247552;
+}
+
+.status-planned-leave {
+  background: #fff0eb;
+  color: #a64732;
+}
+
+.status-training {
+  background: #edf2ff;
+  color: #3d5da9;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    padding: 16px;
+  }
+
+  .brand {
+    margin-bottom: 16px;
+  }
+
+  .sidebar nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .employee-row {
+    align-items: flex-start;
+  }
+}
