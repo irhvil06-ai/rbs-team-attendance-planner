@@ -23,7 +23,7 @@ const months = [
 const DEFAULT_PLANNER_YEAR = 2027;
 const API_BASE_URL =
   (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, "") ||
-  "http://127.0.0.1:8000";
+  "http://USE-IAP238:8000";
 const getCurrentRole = () =>
   localStorage.getItem("rbs-role") || "administrator";
 
