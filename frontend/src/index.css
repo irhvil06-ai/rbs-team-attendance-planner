@@ -24,3 +24,10 @@ select,
 textarea {
   font: inherit;
 }
+.filter-result-count {
+  align-self: center;
+  margin: 0 0 0 4px;
+  color: #596579;
+  font-size: 12px;
+  white-space: nowrap;
+}
